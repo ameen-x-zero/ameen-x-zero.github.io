@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amin Srraj, software engineering student</title>
+<meta name="description" content="Portfolio of Amin Srraj, a software engineering student at KFUPM. Web APIs, Flutter, databases and refactoring.">
+<meta property="og:title" content="Amin Srraj, software engineering student">
+<meta property="og:description" content="Web APIs, Flutter, databases and refactoring.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ameen-x-zero.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top wrap">
+  <a class="name" href="#main">Amin Srraj</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <div class="intro">
+      <h1>I build software, then take it apart to make it simpler.</h1>
+      <p>I’m Amin, a software engineering student at KFUPM. I’ve worked on web APIs, a Flutter app, a database dashboard and a lot of Java refactoring.</p>
+    </div>
+
+    <figure class="lab">
+      <div class="lab-bar">
+        <p id="state" aria-live="polite">One class doing every job in a library system: 202 statements.</p>
+        <button id="toggle" type="button" hidden>Extract classes</button>
+      </div>
+      <div id="stage" class="stage">
+        <noscript><p>LibraryManager went from 202 statements to 63, with the rest moved into seven focused classes.</p></noscript>
+      </div>
+      <figcaption>Each square is one Java statement, as counted by PMD. This is <code>LibraryManager</code> from <a href="https://github.com/ameen-x-zero/3">my library project</a>, before and after refactoring.</figcaption>
+    </figure>
+  </section>
+
+  <section id="work" class="wrap">
+    <h2>Work</h2>
+
+    <article class="feature">
+      <a class="shot" href="https://sultan-swe-3-team-13-swe-363-01-pha.vercel.app"><img src="swe-compass.png" width="1280" height="800" alt="SWE Compass landing page"></a>
+      <div>
+        <h3>SWE Compass</h3>
+        <p>A web platform where KFUPM software engineering students follow their course roadmap, track progress and share study resources. Students, moderators and admins each get their own view.</p>
+        <p><strong>My part, in a team of five:</strong> the CRUD APIs, request validation with Joi, and the API documentation.</p>
+        <p class="tech">React, Express, MongoDB, Joi</p>
+        <p><a href="https://sultan-swe-3-team-13-swe-363-01-pha.vercel.app">Open the live site</a></p>
+      </div>
+    </article>
+
+    <article class="study">
+      <div>
+        <h3>Refactoring three Java systems</h3>
+        <p>Each project started with one manager class that did everything. I split it using Extract Class, Extract Superclass and Extract Method, then measured both versions. Console output stayed identical in all three.</p>
+        <p>The cost: more classes, and 4% to 22% more code overall.</p>
+        <p class="tech">Java, PMD, CPD</p>
+      </div>
+      <div class="scroll">
+      <table>
+        <caption>Size of the main class</caption>
+        <thead><tr><th scope="col">Project</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Change</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><a href="https://github.com/ameen-x-zero/2">Hospital</a></th><td>170 lines</td><td>41</td><td class="good">−76%</td></tr>
+          <tr><th scope="row"><a href="https://github.com/ameen-x-zero/3">Library</a></th><td>202 statements</td><td>63</td><td class="good">−69%</td></tr>
+          <tr><th scope="row"><a href="https://github.com/ameen-x-zero/shop-smells">Online shop</a></th><td>168 statements</td><td>90</td><td class="good">−46%</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </article>
+
+    <div class="pair">
+      <article>
+        <h3>Horse racing database</h3>
+        <p>A dashboard over a MySQL database of horses, owners, trainers and races. Visitors can look up winners and total prize money per trainer. Admins can add races, move horses between stables and approve trainers.</p>
+        <p class="tech">Python, Streamlit, MySQL, pandas</p>
+      </article>
+      <article>
+        <h3>Flutter quiz app</h3>
+        <p>A mobile quiz about Flutter itself. It moves through a start screen, the questions and a results summary, and lets you try again.</p>
+        <p class="tech">Dart, Flutter</p>
+        <p><a href="https://github.com/ameen-x-zero/Flutter_quiz_app">See the code</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills" class="wrap">
+    <h2>Skills</h2>
+    <dl>
+      <div><dt>Languages</dt><dd>Java, Python, JavaScript, Dart, SQL</dd></div>
+      <div><dt>Web and mobile</dt><dd>Express, REST APIs, HTML, CSS, Flutter, Streamlit</dd></div>
+      <div><dt>Data</dt><dd>MySQL, MongoDB</dd></div>
+      <div><dt>Code quality</dt><dd>Refactoring, PMD static analysis, clone detection</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Want to talk about a project?</h2>
+    <p>You can find me on GitHub as <a href="https://github.com/ameen-x-zero">ameen-x-zero</a>.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
